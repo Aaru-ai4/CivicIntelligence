@@ -1,0 +1,6 @@
+{
+  "name": "CivicIntelligence",
+  "description": "An AI-powered Decision Intelligence Platform leveraging real-time spatial analytics, predictive simulation modeling, and Gemini-based scenario forecasting to help organizations, stakeholders, and citizens make better community development choices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
